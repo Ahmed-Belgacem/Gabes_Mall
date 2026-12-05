@@ -1,0 +1,17 @@
+{
+  "name": "gabes-mall-online",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Gabes Mall - online deployment build (React + Express + Socket.IO)",
+  "scripts": {
+    "install:all": "npm --prefix api install && npm --prefix client install",
+    "build": "npm --prefix client install && npm --prefix client run build",
+    "start": "node api/server.js",
+    "dev:api": "npm --prefix api run back",
+    "dev:client": "npm --prefix client start",
+    "serve:local": "npm run build && npm start"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

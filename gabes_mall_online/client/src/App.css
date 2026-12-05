@@ -1,0 +1,123 @@
+body {
+  background: #eee !important;
+  font-size: 14px !important;
+}
+
+.wrapper {
+  margin-top: 80px;
+  margin-bottom: 80px;
+}
+
+.form-signin {
+  max-width: 380px;
+  padding: 15px 35px 45px;
+  margin: 0 auto;
+  background-color: #fff;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+}
+ 
+  .checkbox {
+    font-weight: normal;
+  }
+
+  .form-control {
+    position: relative;
+    font-size: 16px;
+    height: auto;
+    padding: 10px;
+  }
+
+  input[type="text"] {
+    margin-bottom: -1px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+  }
+
+  input[type="password"] {
+    margin-bottom: 20px;
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+  }
+.header{
+  width: 100%;
+  height: 150px;
+  background-color: blue;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+/* ── Shared route loading / auth / error states ── */
+.route-loader {
+  min-height: 70vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  font-family: 'DM Sans', sans-serif;
+  color: #8a8680;
+}
+
+.route-loader-spinner,
+.route-state-spinner {
+  width: 38px;
+  height: 38px;
+  border: 3px solid #e9e4dd;
+  border-top-color: #e8472a;
+  border-radius: 50%;
+  animation: route-spin 0.8s linear infinite;
+}
+
+@keyframes route-spin { to { transform: rotate(360deg); } }
+
+.route-state {
+  max-width: 560px;
+  margin: 78px auto 90px;
+  padding: 52px 30px;
+  background: #fff;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 22px;
+  text-align: center;
+  font-family: 'DM Sans', sans-serif;
+  box-shadow: 0 18px 50px rgba(30, 22, 16, 0.05);
+}
+
+.route-state h2 {
+  font-family: 'Syne', sans-serif;
+  font-size: 24px;
+  font-weight: 800;
+  color: #1a1714;
+  margin: 16px 0 8px;
+}
+
+.route-state p { color: #8a8680; font-size: 14.5px; line-height: 1.65; margin: 0 0 22px; }
+
+.route-state-icon {
+  width: 76px;
+  height: 76px;
+  margin: 0 auto;
+  border-radius: 50%;
+  background: #f5f2ed;
+  color: #8a8680;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+}
+
+.route-state-actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+
+.route-state-btn {
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  background: #fff;
+  color: #1a1714;
+  text-decoration: none;
+  padding: 11px 22px;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.route-state-btn:hover { border-color: #e8472a; color: #e8472a; }
+.route-state-btn--primary { background: #1a1714; border-color: #1a1714; color: #fff; }
+.route-state-btn--primary:hover { background: #e8472a; border-color: #e8472a; color: #fff; }

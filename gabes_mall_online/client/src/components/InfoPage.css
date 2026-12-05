@@ -1,0 +1,179 @@
+.info-root {
+  min-height: 100vh;
+  background: var(--clr-bg, #f5f4f0);
+  font-family: var(--font-body, 'DM Sans', sans-serif);
+  color: var(--clr-text, #1a1714);
+}
+
+.info-page {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 58px 32px 80px;
+}
+
+.info-hero {
+  max-width: 720px;
+  margin-bottom: 40px;
+}
+
+.info-eyebrow {
+  display: block;
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--clr-accent, #e8472a);
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.info-hero h1 {
+  font-family: var(--font-display, 'Syne', sans-serif);
+  font-size: clamp(32px, 4.6vw, 50px);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.08;
+  margin: 0 0 16px;
+}
+
+.info-hero p {
+  color: var(--clr-muted, #8a8680);
+  font-size: 16px;
+  line-height: 1.75;
+  margin: 0;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 18px;
+}
+
+.info-card {
+  background: #fff;
+  border: 1px solid var(--clr-border, rgba(0, 0, 0, 0.08));
+  border-radius: 20px;
+  padding: 28px;
+  box-shadow: 0 12px 36px rgba(30, 22, 16, 0.04);
+  margin-bottom: 18px;
+}
+
+.info-card h2 {
+  font-family: var(--font-display, 'Syne', sans-serif);
+  font-size: 19px;
+  font-weight: 800;
+  margin: 0 0 10px;
+  letter-spacing: -0.01em;
+}
+
+.info-card p {
+  color: var(--clr-muted, #8a8680);
+  font-size: 14.5px;
+  line-height: 1.75;
+  margin: 0;
+}
+
+.info-card a { color: var(--clr-accent, #e8472a); font-weight: 600; text-decoration: none; }
+.info-card a:hover { text-decoration: underline; }
+
+.info-contact {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 18px;
+}
+
+.info-card-icon {
+  display: inline-flex;
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: #fdf0ec;
+  color: var(--clr-accent, #e8472a);
+  align-items: center;
+  justify-content: center;
+  font-size: 19px;
+  margin-bottom: 14px;
+}
+
+.info-track-form { margin-top: 22px; }
+.info-track-form label { display: block; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 8px; color: var(--clr-text-dim, #3d3a36); }
+
+.info-track-row { display: flex; gap: 10px; flex-wrap: wrap; }
+
+.info-track-row input {
+  flex: 1;
+  min-width: 220px;
+  padding: 12px 14px;
+  border-radius: 11px;
+  border: 1.5px solid rgba(0, 0, 0, 0.1);
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+}
+
+.info-track-row input:focus { border-color: var(--clr-accent, #e8472a); box-shadow: 0 0 0 3px rgba(232, 71, 42, 0.09); }
+
+.info-track-row button,
+.info-report-form button {
+  border: none;
+  background: var(--clr-text, #1a1714);
+  color: #fff;
+  border-radius: 11px;
+  padding: 12px 22px;
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.18s ease;
+}
+
+.info-track-row button:hover,
+.info-report-form button:hover { background: var(--clr-accent, #e8472a); }
+.info-report-form button:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.info-track-hint { font-size: 13px; color: var(--clr-muted, #8a8680); margin: 12px 0 0; }
+.info-form-error { color: #b5362a; font-size: 13px; margin: 8px 0 0; }
+
+.info-report-form { display: flex; flex-direction: column; gap: 12px; margin-top: 18px; }
+
+.info-report-form textarea {
+  resize: vertical;
+  padding: 14px;
+  border-radius: 12px;
+  border: 1.5px solid rgba(0, 0, 0, 0.1);
+  font-family: inherit;
+  font-size: 14.5px;
+  outline: none;
+  color: var(--clr-text, #1a1714);
+}
+
+.info-report-form textarea:focus { border-color: var(--clr-accent, #e8472a); box-shadow: 0 0 0 3px rgba(232, 71, 42, 0.09); }
+
+.info-success {
+  background: #eefaf3;
+  border: 1px solid #bce8d1;
+  border-radius: 12px;
+  padding: 18px;
+  margin-top: 16px;
+  color: #176c47;
+}
+
+.info-success p { color: #2b7d58; margin: 5px 0 0; }
+
+.info-cta {
+  display: inline-block;
+  margin-top: 10px;
+  background: var(--clr-text, #1a1714);
+  color: #fff;
+  text-decoration: none;
+  padding: 13px 26px;
+  border-radius: 11px;
+  font-weight: 700;
+  transition: background 0.18s ease;
+}
+
+.info-cta:hover { background: var(--clr-accent, #e8472a); color: #fff; }
+
+@media (max-width: 600px) {
+  .info-page { padding: 34px 18px 60px; }
+  .info-card { padding: 22px; }
+}

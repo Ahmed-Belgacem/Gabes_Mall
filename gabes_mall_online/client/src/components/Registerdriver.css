@@ -1,0 +1,158 @@
+.register-page {
+  min-height: 100vh;
+  background-color: #f5f6fa;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 40px 16px;
+}
+
+.register-card {
+  background-color: #fff;
+  border-radius: 14px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  padding: 36px 32px;
+  width: 100%;
+  max-width: 480px;
+}
+
+.register-title {
+  margin: 0 0 24px;
+  font-size: 22px;
+  font-weight: 700;
+  color: #1a1a2e;
+}
+
+.register-tab-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.register-tab-btn {
+  padding: 7px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.register-tab-btn.user {
+  border: 2px solid #3498db;
+  background-color: #3498db;
+  color: #fff;
+}
+.register-tab-btn.user.inactive {
+  border: 2px solid #e0e0e0;
+  background-color: #fff;
+  color: #555;
+}
+
+.register-tab-btn.partner {
+  border: 2px solid #f39c12;
+  background-color: #f39c12;
+  color: #fff;
+}
+.register-tab-btn.partner.inactive {
+  border: 2px solid #e0e0e0;
+  background-color: #fff;
+  color: #555;
+}
+
+.register-tab-btn.driver {
+  border: 2px solid #27ae60;
+  background-color: #27ae60;
+  color: #fff;
+}
+.register-tab-btn.driver.inactive {
+  border: 2px solid #e0e0e0;
+  background-color: #fff;
+  color: #555;
+}
+
+.register-section-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: #999;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin: 20px 0 10px;
+}
+
+.register-input {
+  display: block;
+  width: 100%;
+  padding: 10px 14px;
+  margin-bottom: 12px;
+  border-radius: 9px;
+  border: 1.5px solid #e0e0e0;
+  font-size: 14px;
+  box-sizing: border-box;
+  outline: none;
+  background-color: #fafafa;
+}
+
+.register-row {
+  display: flex;
+  gap: 12px;
+}
+
+.register-submit-btn {
+  display: block;
+  width: 100%;
+  padding: 13px;
+  margin-top: 20px;
+  background-color: #27ae60;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.register-submit-btn:disabled {
+  opacity: 0.7;
+}
+
+.register-login-link {
+  text-align: center;
+  font-size: 14px;
+  color: #888;
+  margin-top: 16px;
+}
+
+.register-error-msg {
+  color: #e74c3c;
+  font-size: 13px;
+  font-weight: 600;
+  margin-top: 10px;
+  margin-bottom: 0;
+}
+
+.register-success-wrap {
+  text-align: center;
+  margin-top: 100px;
+  padding: 0 20px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.register-success-icon {
+  font-size: 56px;
+  margin-bottom: 16px;
+}
+
+.register-success-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin-bottom: 10px;
+}
+
+.register-success-sub {
+  font-size: 15px;
+  color: #888;
+  max-width: 380px;
+  margin: 0 auto 28px;
+  line-height: 1.6;
+}

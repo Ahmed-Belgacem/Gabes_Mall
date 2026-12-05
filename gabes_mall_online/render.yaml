@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: gabes-mall
+    runtime: node
+    plan: free
+    buildCommand: npm --prefix api install && npm --prefix client install && npm --prefix client run build
+    startCommand: node api/server.js
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: 20.18.0
+      - key: CLIENT_ORIGIN
+        value: "*"
+      - key: DB_URI
+        sync: false
+      - key: SecretOrKey
+        sync: false
+      - key: CLOUDINARY_CLOUD_NAME
+        sync: false
+      - key: CLOUDINARY_API_KEY
+        sync: false
+      - key: CLOUDINARY_API_SECRET
+        sync: false
