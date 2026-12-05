@@ -63,7 +63,7 @@ This serves the React app and the API from **one URL**, so the API, Socket.IO, c
 6. Create the service and wait for the build.
 7. Open the Render URL. The frontend and API are both live there.
 
-> The included `render.yaml` can also deploy this as a **Blueprint** automatically.
+> Render only auto-detects a `render.yaml` at the repository root. This file documents the exact settings for the `gabes_mall_online` subfolder, so use the manual fields above (or move and adjust the file yourself).
 
 > Render's free plan sleeps after inactivity, so the first visit can take ~30–60 seconds. Socket.IO works while the service is awake.
 
@@ -116,7 +116,7 @@ npm --prefix client install
 npm --prefix client run build
 
 # Start the API + frontend on one port
-$env:PORT = "5000"
+$env:PORT = "5001"
 node api/server.js
 ```
 
@@ -131,7 +131,7 @@ start-online.bat
 Install [cloudflared](https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/downloads/) and run:
 
 ```bash
-cloudflared tunnel --url http://localhost:5000
+cloudflared tunnel --url http://localhost:5001
 ```
 
 Cloudflare prints a public URL such as:
@@ -146,8 +146,8 @@ Open that URL. It serves the frontend, API, and Socket.IO through the same origi
 
 ### Alternative tunnel tools
 
-- `npx localtunnel --port 5000`
-- `ngrok http 5000` (requires an ngrok account/authtoken)
+- `npx localtunnel --port 5001`
+- `ngrok http 5001` (requires an ngrok account/authtoken)
 
 ---
 

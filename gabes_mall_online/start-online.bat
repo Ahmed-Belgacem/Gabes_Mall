@@ -9,7 +9,8 @@ if errorlevel 1 goto :error
 call npm --prefix client run build
 if errorlevel 1 goto :error
 
-if "%PORT%"=="" set PORT=5000
+rem Port 5001 keeps the online copy separate from the original API on 5000.
+if "%PORT%"=="" set PORT=5001
 
 echo.
 echo Starting Gabes Mall on http://localhost:%PORT%
