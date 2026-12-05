@@ -1,0 +1,122 @@
+.category-page {
+  padding: 20px;
+}
+
+.category-page h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.category-loading {
+  text-align: center;
+}
+
+.category-filter-bar {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  margin-bottom: 30px;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 10px;
+}
+
+.category-filter-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  user-select: none;
+}
+
+.category-filter-icon {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  transition: all 0.2s;
+}
+
+.category-filter-label {
+  font-size: 13px;
+  font-weight: bold;
+  text-align: center;
+  transition: all 0.2s;
+}
+
+.category-child-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.category-child-submenu {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  overflow: hidden;
+  transition: max-width 0.3s ease, opacity 0.25s ease;
+}
+
+.category-child-arrow {
+  font-size: 18px;
+  color: #007bff;
+  flex-shrink: 0;
+}
+
+.category-child-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  transition: all 0.2s;
+}
+
+.category-child-label {
+  font-size: 12px;
+  font-weight: bold;
+  text-align: center;
+  transition: all 0.2s;
+}
+
+.category-partners-grid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.category-partner-card {
+  width: 200px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+}
+
+.category-partner-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.category-partner-name {
+  padding: 10px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.category-partner-types {
+  padding: 0 10px 10px;
+  text-align: center;
+  color: #666;
+  font-size: 13px;
+}

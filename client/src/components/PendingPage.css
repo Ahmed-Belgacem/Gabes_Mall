@@ -1,0 +1,32 @@
+.pending-page {
+  text-align: center;
+  margin-top: 100px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.pending-icon {
+  font-size: 60px;
+  margin-bottom: 16px;
+}
+
+.pending-title {
+  color: #1a1a2e;
+  margin-bottom: 8px;
+}
+
+.pending-description {
+  color: #888;
+  max-width: 400px;
+  margin: 0 auto 24px;
+}
+
+.pending-btn {
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 24px;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 14px;
+}

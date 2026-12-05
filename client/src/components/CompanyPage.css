@@ -1,0 +1,450 @@
+/* ── Page wrapper ── */
+.dashboard-page {
+  padding: 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* ── Access guards ── */
+.dashboard-guard {
+  text-align: center;
+  margin-top: 60px;
+}
+
+/* ── Header ── */
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+/* ── Notification bell ── */
+.dashboard-bell-wrapper {
+  position: relative;
+}
+
+.dashboard-bell-btn {
+  background: none;
+  border: none;
+  font-size: 28px;
+  cursor: pointer;
+  position: relative;
+}
+
+.dashboard-bell-badge {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  background-color: #dc3545;
+  color: #fff;
+  border-radius: 50%;
+  font-size: 12px;
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ── Notification dropdown ── */
+.dashboard-notif-dropdown {
+  position: absolute;
+  right: 0;
+  top: 40px;
+  width: 340px;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+  z-index: 999;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.dashboard-notif-dropdown-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+}
+
+.dashboard-notif-mark-all {
+  background: none;
+  border: none;
+  color: #007bff;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.dashboard-notif-empty {
+  padding: 20px;
+  text-align: center;
+  color: #999;
+}
+
+.dashboard-notif-item {
+  padding: 14px 15px;
+  border-bottom: 1px solid #f0f0f0;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.dashboard-notif-item--unread { background-color: #f0f7ff; }
+.dashboard-notif-item--read   { background-color: #fff; }
+
+.dashboard-notif-message { font-size: 14px; margin-bottom: 5px; }
+.dashboard-notif-time    { font-size: 11px; color: #999; }
+
+/* ── Tabs ── */
+.dashboard-tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.dashboard-tab-btn {
+  padding: 8px 20px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 14px;
+  text-transform: capitalize;
+}
+
+.dashboard-tab-btn--active   { background-color: #007bff; color: #fff; }
+.dashboard-tab-btn--inactive { background-color: #f0f0f0; color: #333; }
+
+.dashboard-delete-all-btn {
+  margin-left: auto;
+  padding: 8px 20px;
+  border-radius: 20px;
+  border: none;
+  background-color: #dc3545;
+  color: #fff;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+/* ── Orders list ── */
+.dashboard-orders-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.dashboard-no-orders {
+  text-align: center;
+  color: #999;
+  margin-top: 40px;
+  font-size: 18px;
+}
+
+/* ── Order card ── */
+.dashboard-order-card {
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  overflow: hidden;
+}
+
+/* ── Order header ── */
+.dashboard-order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #eee;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.dashboard-order-id-label  { font-size: 13px; color: #999; }
+.dashboard-order-id-value  { font-weight: bold; font-size: 14px; color: #333; }
+.dashboard-order-customer  { display: flex; align-items: center; gap: 5px; margin-top: 4px; }
+.dashboard-order-customer-name { font-size: 13px; font-weight: 600; color: #007bff; }
+
+.dashboard-order-meta-label { font-size: 13px; color: #999; }
+.dashboard-order-meta-value { font-size: 14px; }
+
+.dashboard-order-status-badge {
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 13px;
+  color: #fff;
+}
+
+.dashboard-order-delete-btn {
+  background-color: #dc3545;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 6px 12px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 13px;
+}
+
+/* ── Order items table ── */
+.dashboard-order-items {
+  padding: 15px 20px;
+}
+
+.dashboard-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.dashboard-table thead tr {
+  border-bottom: 2px solid #eee;
+}
+
+.dashboard-th {
+  padding: 10px;
+  text-align: left;
+  font-size: 13px;
+  color: #666;
+  font-weight: 600;
+}
+
+.dashboard-td {
+  padding: 12px 10px;
+  font-size: 14px;
+}
+
+.dashboard-item-row {
+  border-bottom: 1px solid #f0f0f0;
+  transition: background 0.2s;
+}
+
+.dashboard-item-row--accepted { background-color: #f0fff4; }
+.dashboard-item-row--rejected { background-color: #fff5f5; }
+.dashboard-item-row--neutral  { background-color: transparent; }
+
+.dashboard-item-img-cell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.dashboard-item-img {
+  width: 50px;
+  height: 50px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.dashboard-item-img--grayscale {
+  width: 50px;
+  height: 50px;
+  border-radius: 8px;
+  object-fit: cover;
+  filter: grayscale(60%);
+}
+
+.dashboard-item-name--strikethrough { text-decoration: line-through; color: #aaa; }
+.dashboard-item-name--rejected      { text-decoration: line-through; color: #aaa; }
+
+.dashboard-item-desc-badge {
+  font-size: 12px;
+  color: #888;
+  background-color: #fffbf5;
+  border: 1px dashed #ffd0b0;
+  border-radius: 6px;
+  padding: 3px 8px;
+  display: inline-block;
+}
+
+.dashboard-item-empty { color: #ccc; font-size: 12px; }
+
+.dashboard-item-rejection-badge {
+  font-size: 12px;
+  color: #dc3545;
+  background-color: #fff0f0;
+  border: 1px dashed #dc3545;
+  border-radius: 6px;
+  padding: 3px 8px;
+  display: inline-block;
+}
+
+/* ── Per-item decision controls ── */
+.dashboard-item-decision {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.dashboard-item-accept-btn {
+  padding: 5px 12px;
+  border-radius: 6px;
+  border: 2px solid #28a745;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 12px;
+  transition: all 0.15s;
+}
+
+.dashboard-item-accept-btn--active   { background-color: #28a745; color: #fff; }
+.dashboard-item-accept-btn--inactive { background-color: transparent; color: #28a745; }
+
+.dashboard-item-reject-btn {
+  padding: 5px 12px;
+  border-radius: 6px;
+  border: 2px solid #dc3545;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 12px;
+  transition: all 0.15s;
+}
+
+.dashboard-item-reject-btn--active   { background-color: #dc3545; color: #fff; }
+.dashboard-item-reject-btn--inactive { background-color: transparent; color: #dc3545; }
+
+.dashboard-item-reason-input {
+  padding: 5px 10px;
+  border-radius: 6px;
+  border: 1px solid #dc3545;
+  font-size: 12px;
+  width: 180px;
+  outline: none;
+  background-color: #fff5f5;
+}
+
+/* ── Decision summary bar ── */
+.dashboard-decision-summary {
+  margin-top: 12px;
+  padding: 10px 14px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 13px;
+  color: #555;
+}
+
+.dashboard-decision-accepted { color: #28a745; font-weight: bold; }
+.dashboard-decision-rejected { color: #dc3545; font-weight: bold; }
+.dashboard-decision-pending  { color: #ffc107; font-weight: bold; }
+
+/* ── Rejected items section ── */
+.dashboard-rejected-items {
+  margin-top: 16px;
+}
+
+.dashboard-rejected-items-title {
+  font-size: 13px;
+  font-weight: bold;
+  color: #dc3545;
+  margin-bottom: 8px;
+}
+
+.dashboard-rejected-table-header tr {
+  border-bottom: 1px solid #f5c6cb;
+}
+
+.dashboard-rejected-item-row {
+  border-bottom: 1px solid #f0f0f0;
+  background-color: #fff5f5;
+}
+
+/* ── Order footer ── */
+.dashboard-order-footer {
+  padding: 15px 20px;
+  background-color: #f8f9fa;
+  border-top: 1px solid #eee;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.dashboard-order-totals {
+  display: flex;
+  gap: 30px;
+}
+
+.dashboard-order-total-label { color: #999; font-size: 13px; }
+
+.dashboard-order-receive { color: #28a745; }
+
+.dashboard-delivery-status-badge {
+  padding: 6px 16px;
+  border-radius: 20px;
+  background-color: #e8f0fe;
+  color: #007bff;
+  font-weight: bold;
+  font-size: 13px;
+}
+
+.dashboard-order-actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+/* ── Generic button ── */
+.dashboard-btn {
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 18px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.dashboard-btn--disabled {
+  background-color: #ccc !important;
+  cursor: not-allowed;
+}
+
+/* ── Reject Modal ── */
+.dashboard-reject-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0,0,0,0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+.dashboard-reject-modal-box {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 28px;
+  width: 420px;
+  max-width: 90vw;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.18);
+}
+
+.dashboard-reject-modal-box h5 {
+  margin-bottom: 15px;
+}
+
+.dashboard-reject-textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  box-sizing: border-box;
+  resize: none;
+}
+
+.dashboard-reject-modal-footer {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  margin-top: 15px;
+}

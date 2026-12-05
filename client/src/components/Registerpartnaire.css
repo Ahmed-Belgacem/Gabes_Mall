@@ -1,0 +1,269 @@
+/* ── Registerpartnaire.css ── */
+
+.rp-page {
+  min-height: 100vh;
+  background-color: #f5f6fa;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 40px 16px;
+}
+
+.rp-card {
+  background-color: #fff;
+  border-radius: 14px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  padding: 36px 32px;
+  width: 100%;
+  max-width: 480px;
+}
+
+.rp-title {
+  margin: 0 0 24px;
+  font-size: 22px;
+  font-weight: 700;
+  color: #1a1a2e;
+}
+
+.rp-tab-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.rp-tab-btn {
+  padding: 7px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.rp-tab-btn--user {
+  border: 2px solid #e0e0e0;
+  background-color: #fff;
+  color: #555;
+}
+.rp-tab-btn--user.active {
+  border-color: #3498db;
+  background-color: #3498db;
+  color: #fff;
+}
+
+.rp-tab-btn--partner {
+  border: 2px solid #e0e0e0;
+  background-color: #fff;
+  color: #555;
+}
+.rp-tab-btn--partner.active {
+  border-color: #f39c12;
+  background-color: #f39c12;
+  color: #fff;
+}
+
+.rp-tab-btn--driver {
+  border: 2px solid #e0e0e0;
+  background-color: #fff;
+  color: #555;
+}
+.rp-tab-btn--driver.active {
+  border-color: #27ae60;
+  background-color: #27ae60;
+  color: #fff;
+}
+
+.rp-section-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: #999;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin: 20px 0 10px;
+}
+
+.rp-input {
+  display: block;
+  width: 100%;
+  padding: 10px 14px;
+  margin-bottom: 12px;
+  border-radius: 9px;
+  border: 1.5px solid #e0e0e0;
+  font-size: 14px;
+  box-sizing: border-box;
+  outline: none;
+  background-color: #fafafa;
+}
+
+.rp-row {
+  display: flex;
+  gap: 12px;
+}
+
+.rp-row .rp-input {
+  flex: 1;
+}
+
+.rp-checkbox-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 12px;
+  padding: 14px;
+  background-color: #fafafa;
+  border-radius: 9px;
+  border: 1.5px solid #e0e0e0;
+}
+
+.rp-checkbox-label {
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  color: #444;
+  cursor: pointer;
+  padding: 4px 10px;
+  border-radius: 6px;
+  background-color: #fff;
+  border: 1px solid #e0e0e0;
+}
+
+.rp-checkbox-label input[type="checkbox"] {
+  margin-right: 8px;
+  accent-color: #f39c12;
+}
+
+.rp-toggle-btn {
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: 9px;
+  border: 1.5px solid #e0e0e0;
+  background-color: #fafafa;
+  font-size: 14px;
+  font-weight: 600;
+  color: #555;
+  cursor: pointer;
+  margin-bottom: 12px;
+  text-align: left;
+}
+
+.rp-availability-box {
+  padding: 14px;
+  background-color: #fafafa;
+  border-radius: 9px;
+  border: 1.5px solid #e0e0e0;
+  margin-bottom: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.rp-avail-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.rp-avail-checkbox {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  min-width: 120px;
+}
+
+.rp-avail-checkbox input[type="checkbox"] {
+  margin-right: 8px;
+  accent-color: #f39c12;
+}
+
+.rp-avail-day {
+  width: 90px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.rp-avail-times {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.rp-avail-sep {
+  font-size: 12px;
+  color: #aaa;
+}
+
+.rp-avail-closed {
+  font-size: 13px;
+  color: #e74c3c;
+  font-weight: 600;
+}
+
+.rp-time-input {
+  padding: 6px 10px;
+  border-radius: 7px;
+  border: 1.5px solid #e0e0e0;
+  font-size: 13px;
+  outline: none;
+  background-color: #fff;
+}
+
+.rp-submit-btn {
+  display: block;
+  width: 100%;
+  padding: 13px;
+  background-color: #f39c12;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 24px;
+}
+
+.rp-login-link {
+  text-align: center;
+  font-size: 14px;
+  color: #888;
+  margin-top: 16px;
+}
+
+/* ── Success screen ── */
+.rp-success-wrap {
+  text-align: center;
+  margin-top: 100px;
+  padding: 0 20px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.rp-success-icon {
+  font-size: 56px;
+  margin-bottom: 16px;
+}
+
+.rp-success-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin-bottom: 10px;
+}
+
+.rp-success-sub {
+  font-size: 15px;
+  color: #888;
+  max-width: 360px;
+  margin: 0 auto 28px;
+}
+
+.rp-success-btn {
+  display: block;
+  width: auto;
+  padding: 13px 28px;
+  background-color: #f39c12;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  margin: 0 auto;
+}
